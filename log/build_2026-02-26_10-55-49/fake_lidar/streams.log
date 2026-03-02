@@ -1,0 +1,37 @@
+[0.611s] Invoking command in '/home/siangting/Desktop/fake_lidar/src/fake_lidar': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/siangting/Desktop/fake_lidar/build/fake_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fake_lidar build --build-base /home/siangting/Desktop/fake_lidar/build/fake_lidar/build install --record /home/siangting/Desktop/fake_lidar/build/fake_lidar/install.log --single-version-externally-managed install_data
+[0.854s] running egg_info
+[0.854s] creating ../../build/fake_lidar/fake_lidar.egg-info
+[0.855s] writing ../../build/fake_lidar/fake_lidar.egg-info/PKG-INFO
+[0.855s] writing dependency_links to ../../build/fake_lidar/fake_lidar.egg-info/dependency_links.txt
+[0.855s] writing entry points to ../../build/fake_lidar/fake_lidar.egg-info/entry_points.txt
+[0.856s] writing requirements to ../../build/fake_lidar/fake_lidar.egg-info/requires.txt
+[0.856s] writing top-level names to ../../build/fake_lidar/fake_lidar.egg-info/top_level.txt
+[0.856s] writing manifest file '../../build/fake_lidar/fake_lidar.egg-info/SOURCES.txt'
+[0.858s] reading manifest file '../../build/fake_lidar/fake_lidar.egg-info/SOURCES.txt'
+[0.858s] writing manifest file '../../build/fake_lidar/fake_lidar.egg-info/SOURCES.txt'
+[0.858s] running build
+[0.859s] running build_py
+[0.859s] creating /home/siangting/Desktop/fake_lidar/build/fake_lidar/build
+[0.859s] creating /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib
+[0.859s] creating /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar
+[0.859s] copying fake_lidar/__init__.py -> /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar
+[0.859s] copying fake_lidar/fake_lidar_node.py -> /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar
+[0.859s] running install
+[0.860s] running install_lib
+[0.861s] creating /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar
+[0.862s] copying /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar/__init__.py -> /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar
+[0.862s] copying /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar/fake_lidar_node.py -> /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar
+[0.862s] byte-compiling /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar/__init__.py to __init__.cpython-310.pyc
+[0.862s] byte-compiling /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar/fake_lidar_node.py to fake_lidar_node.cpython-310.pyc
+[0.862s] running install_data
+[0.863s] creating /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/ament_index
+[0.863s] creating /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/ament_index/resource_index
+[0.863s] creating /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/ament_index/resource_index/packages
+[0.864s] copying resource/fake_lidar -> /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/ament_index/resource_index/packages
+[0.864s] copying package.xml -> /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/fake_lidar
+[0.864s] running install_egg_info
+[0.865s] Copying ../../build/fake_lidar/fake_lidar.egg-info to /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar-0.0.0-py3.10.egg-info
+[0.866s] running install_scripts
+[0.887s] Installing fake_lidar_node script to /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/fake_lidar
+[0.887s] writing list of installed files to '/home/siangting/Desktop/fake_lidar/build/fake_lidar/install.log'
+[0.928s] Invoked command in '/home/siangting/Desktop/fake_lidar/src/fake_lidar' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/siangting/Desktop/fake_lidar/build/fake_lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/fake_lidar build --build-base /home/siangting/Desktop/fake_lidar/build/fake_lidar/build install --record /home/siangting/Desktop/fake_lidar/build/fake_lidar/install.log --single-version-externally-managed install_data

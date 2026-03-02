@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/fake_lidar/fake_lidar.egg-info
+writing ../../build/fake_lidar/fake_lidar.egg-info/PKG-INFO
+writing dependency_links to ../../build/fake_lidar/fake_lidar.egg-info/dependency_links.txt
+writing entry points to ../../build/fake_lidar/fake_lidar.egg-info/entry_points.txt
+writing requirements to ../../build/fake_lidar/fake_lidar.egg-info/requires.txt
+writing top-level names to ../../build/fake_lidar/fake_lidar.egg-info/top_level.txt
+writing manifest file '../../build/fake_lidar/fake_lidar.egg-info/SOURCES.txt'
+reading manifest file '../../build/fake_lidar/fake_lidar.egg-info/SOURCES.txt'
+writing manifest file '../../build/fake_lidar/fake_lidar.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/siangting/Desktop/fake_lidar/build/fake_lidar/build
+creating /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib
+creating /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar
+copying fake_lidar/__init__.py -> /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar
+copying fake_lidar/fake_lidar_node.py -> /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar
+running install
+running install_lib
+creating /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar
+copying /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar/__init__.py -> /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar
+copying /home/siangting/Desktop/fake_lidar/build/fake_lidar/build/lib/fake_lidar/fake_lidar_node.py -> /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar
+byte-compiling /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar/fake_lidar_node.py to fake_lidar_node.cpython-310.pyc
+running install_data
+creating /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/ament_index
+creating /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/ament_index/resource_index
+creating /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/ament_index/resource_index/packages
+copying resource/fake_lidar -> /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/ament_index/resource_index/packages
+copying package.xml -> /home/siangting/Desktop/fake_lidar/install/fake_lidar/share/fake_lidar
+running install_egg_info
+Copying ../../build/fake_lidar/fake_lidar.egg-info to /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/python3.10/site-packages/fake_lidar-0.0.0-py3.10.egg-info
+running install_scripts
+Installing fake_lidar_node script to /home/siangting/Desktop/fake_lidar/install/fake_lidar/lib/fake_lidar
+writing list of installed files to '/home/siangting/Desktop/fake_lidar/build/fake_lidar/install.log'
